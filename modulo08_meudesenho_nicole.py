@@ -37,3 +37,7 @@ woody = BonecoToyStory(
     dono = "Andy",
     frase_de_efeito = "Tem uma cobra na minha bota!"
 )
+
+
+
+print(f'Nome: {woody.nome} | Dono: {woody.dono} | frase: {woody.frase_de_efeito}')
